@@ -15,12 +15,12 @@ collections:
         label: "Genel"
         file: "content/site.json"
         fields:
-          - {label: "Site Başlığı", name: "title", widget: "string"}
-          - {label: "Alt Başlık", name: "subtitle", widget: "string", required: false}
-          - {label: "Telefon", name: "phone", widget: "string"}
-          - {label: "WhatsApp", name: "whatsapp", widget: "string"}
-          - {label: "Adres", name: "address", widget: "string"}
-          - {label: "Alt Yazı", name: "footer_note", widget: "string", required: false}
+          - { label: "Site Başlığı", name: "title", widget: "string" }
+          - { label: "Alt Başlık", name: "subtitle", widget: "string", required: false }
+          - { label: "Telefon", name: "phone", widget: "string" }
+          - { label: "WhatsApp", name: "whatsapp", widget: "string" }
+          - { label: "Adres", name: "address", widget: "string" }
+          - { label: "Alt Yazı", name: "footer_note", widget: "string", required: false }
 
   - name: "products"
     label: "Ürünler"
@@ -30,11 +30,14 @@ collections:
     extension: "json"
     summary: "{{name}} — {{price}}"
     fields:
-      - {label: "ID", name: "id", widget: "string"}
-      - {label: "Ad", name: "name", widget: "string"}
-      - {label: "Fiyat (TRY)", name: "price", widget: "number", value_type: "int", min: 0}
-      - {label: "Görsel Yolu", name: "img", widget: "string"}
-      - {label: "Özellikler", name: "specs", widget: "list", field: {label: "Özellik", name: "item", widget: "string"}}
+      - { label: "ID", name: "id", widget: "string" }
+      - { label: "Ad", name: "name", widget: "string" }
+      - { label: "Fiyat (TRY)", name: "price", widget: "number", value_type: "int", min: 0 }
+      - { label: "Görsel Yolu", name: "img", widget: "string" }
+      - label: "Özellikler"
+        name: "specs"
+        widget: "list"
+        field: { label: "Özellik", name: "item", widget: "string" }
 
   - name: "products_index"
     label: "Ürün Dizini"
@@ -47,4 +50,4 @@ collections:
             name: "items"
             widget: "list"
             fields:
-              - {label: "Dosya", name: "file", widget: "string"}
+              - { label: "Dosya", name: "file", widget: "string" }
